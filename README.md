@@ -6,6 +6,8 @@ Each challenge lives in its own folder, scaffolded with [Scaffold-ETH 2](https:/
 
 ## Progress
 
+All six challenges (0–5) are completed, submitted and accepted on SpeedRunEthereum.
+
 | # | Challenge | Folder | Live app (Vercel) | Contract (Sepolia Etherscan) | Status |
 |---|-----------|--------|-------------------|------------------------------|--------|
 | 0 | Tokenization (NFT) | [`challenge-tokenization`](./challenge-tokenization) | [sre-tokenization-xi.vercel.app](https://sre-tokenization-xi.vercel.app) | [YourCollectible](https://sepolia.etherscan.io/address/0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30) | ✅ Submitted |
@@ -13,7 +15,7 @@ Each challenge lives in its own folder, scaffolded with [Scaffold-ETH 2](https:/
 | 2 | Token Vendor | [`challenge-token-vendor`](./challenge-token-vendor) | [sre-token-vendor-six.vercel.app](https://sre-token-vendor-six.vercel.app) | [Vendor](https://sepolia.etherscan.io/address/0x27c6688cadb5d5d4c5a6c0fbf0c7c554931fd2d2) | ✅ Submitted |
 | 3 | Dice Game | [`challenge-dice-game`](./challenge-dice-game) | [sre-dice-game-henna.vercel.app](https://sre-dice-game-henna.vercel.app) | [RiggedRoll](https://sepolia.etherscan.io/address/0xfe750b860d561ed378d2cbb1ec965c4aeda74889) | ✅ Submitted |
 | 4 | Build a DEX | [`challenge-dex`](./challenge-dex) | [sre-dex-one.vercel.app](https://sre-dex-one.vercel.app) | [DEX](https://sepolia.etherscan.io/address/0x897c7d12a4252c8019d2192c5895d0d795b9991a) | ✅ Submitted |
-| 5 | Oracles | — | — | — | ⏳ |
+| 5 | Oracles | [`challenge-oracles`](./challenge-oracles) | [sre-oracles-nu.vercel.app](https://sre-oracles-nu.vercel.app) | [OptimisticOracle](https://sepolia.etherscan.io/address/0xd42eb0b842867a0246a996aa3df72838a913ab8a) | ✅ Submitted |
 
 ## Running a challenge locally
 
