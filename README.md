@@ -10,7 +10,7 @@ Each challenge lives in its own folder, scaffolded with [Scaffold-ETH 2](https:/
 |---|-----------|--------|-------------------|------------------------------|--------|
 | 0 | Tokenization (NFT) | [`challenge-tokenization`](./challenge-tokenization) | [sre-tokenization-xi.vercel.app](https://sre-tokenization-xi.vercel.app) | [YourCollectible](https://sepolia.etherscan.io/address/0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30) | ✅ Submitted |
 | 1 | Crowdfunding | [`challenge-crowdfunding`](./challenge-crowdfunding) | [sre-crowdfunding-chi.vercel.app](https://sre-crowdfunding-chi.vercel.app) | [CrowdFund](https://sepolia.etherscan.io/address/0x4803466f82ae06667878a425f5f938e9fc01db91) | ✅ Submitted |
-| 2 | Token Vendor | — | — | — | ⏳ |
+| 2 | Token Vendor | [`challenge-token-vendor`](./challenge-token-vendor) | [sre-token-vendor-six.vercel.app](https://sre-token-vendor-six.vercel.app) | [Vendor](https://sepolia.etherscan.io/address/0x27c6688cadb5d5d4c5a6c0fbf0c7c554931fd2d2) | ✅ Submitted |
 | 3 | Dice Game | — | — | — | ⏳ |
 | 4 | Build a DEX | — | — | — | ⏳ |
 | 5 | Oracles | — | — | — | ⏳ |
