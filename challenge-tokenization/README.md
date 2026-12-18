@@ -1,25 +1,25 @@
-# 🎟 Challenge 0: Tokenization – Bài nộp
+# 🎟 Challenge 0: Tokenization – Submission
 
-> Phần này tóm tắt bài làm. Hướng dẫn gốc của Scaffold-ETH 2 / SpeedRunEthereum được giữ nguyên ở bên dưới.
+> This section summarizes my submission. The original Scaffold-ETH 2 / SpeedRunEthereum instructions are kept unchanged below.
 
-**Mục tiêu:** deploy một contract NFT (ERC-721) và một ứng dụng web cho phép mint và chuyển NFT, rồi đưa lên mạng thử nghiệm công khai.
+**Goal:** deploy an NFT (ERC-721) contract and a web app that lets users mint and transfer NFTs, then ship both to a public testnet.
 
 | | |
 |---|---|
-| Mạng | Ethereum Sepolia (testnet) |
+| Network | Ethereum Sepolia (testnet) |
 | Contract | `YourCollectible` (ERC-721) |
-| Địa chỉ contract | [`0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30`](https://sepolia.etherscan.io/address/0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30) (đã verify) |
-| Ứng dụng | https://sre-tokenization-xi.vercel.app |
-| Trạng thái | Đã nộp trên SpeedRunEthereum |
+| Contract address | [`0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30`](https://sepolia.etherscan.io/address/0x79c4f8d5dc5bec3c6009ffbbb9a7f7079bf83a30) (verified) |
+| Live app | https://sre-tokenization-xi.vercel.app |
+| Status | Submitted on SpeedRunEthereum |
 
-**Các bước đã thực hiện**
+**What I did**
 
-1. Tạo project bằng `npx create-eth@2.1.0 -e challenge-tokenization challenge-tokenization` (Hardhat).
-2. Chạy local (`yarn chain`, `yarn deploy`, `yarn start`): dùng burner wallet và faucet local, mint NFT, chuyển NFT sang một ví khác, kiểm tra chủ sở hữu bằng `ownerOf(tokenId)` ở tab Debug Contracts.
-3. Chạy `yarn test`: tất cả test đều pass.
-4. Tạo ví deployer bằng `yarn generate`, nạp Sepolia ETH từ faucet, deploy bằng `yarn deploy --network sepolia`.
-5. Đổi `targetNetworks` trong `packages/nextjs/scaffold.config.ts` thành `[chains.sepolia]`, deploy frontend bằng `yarn vercel --prod`.
-6. Verify contract bằng `yarn verify --network sepolia`.
+1. Scaffolded the project with `npx create-eth@2.1.0 -e challenge-tokenization challenge-tokenization` (Hardhat).
+2. Ran it locally (`yarn chain`, `yarn deploy`, `yarn start`): used burner wallets and the local faucet, minted NFTs, transferred an NFT to another wallet, and checked ownership with `ownerOf(tokenId)` in the Debug Contracts tab.
+3. Ran `yarn test`: all tests pass.
+4. Created a deployer account with `yarn generate`, funded it with Sepolia ETH from a faucet, and deployed with `yarn deploy --network sepolia`.
+5. Set `targetNetworks` in `packages/nextjs/scaffold.config.ts` to `[chains.sepolia]` and deployed the frontend with `yarn vercel --prod`.
+6. Verified the contract with `yarn verify --network sepolia`.
 
 ---
 
