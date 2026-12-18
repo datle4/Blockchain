@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Node / Scaffold-ETH ---
+node_modules/
+.next/
+.vercel/
+.yarn/cache/
+.yarn/install-state.gz
+*.tsbuildinfo
+.DS_Store
+
+# Secrets: KHÔNG commit (chứa private key deployer, API key)
+.env
+.env.*
+!.env.example
